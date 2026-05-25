@@ -362,21 +362,6 @@ If you still do not see it, reload the page with DevTools already open and play 
 
 ---
 
-## Publishing this to GitHub
-
-Create a new empty GitHub repository, then from this project folder run:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: generic macOS HLS downloader"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/hls-video-downloader.git
-git push -u origin main
-```
-
----
-
 ## Optional: create a release with the `.app`
 
 After building:
